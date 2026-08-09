@@ -124,7 +124,7 @@ Download the latest release for your platform (macOS / Windows / Linux, arm64 & 
 
 ### First Launch
 
-The **setup wizard** walks you through: language & region, AI provider (API key or OAuth), skill packs, and config validation—all through a graphical interface. Start chatting right after.
+The **setup wizard** walks you through the basics on first launch. Then just chat with your AI growth director about your product—it **automatically summarizes your product and competitive landscape, generates a growth plan based on your goals, and assigns tasks to platform-specific agents**—**then autonomously grows your user base for you, without your ongoing involvement.**
 
 ---
 
