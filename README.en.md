@@ -44,7 +44,7 @@
 
 **GrowthClaw (Xuan Ce) is an all-in-one intelligent growth platform for SMBs.** Powered by large language models and autonomous AI agents, it closes the loop of **selling-point distillation → content creation → compliant cross-platform publishing → lead capture → customer operations → business review**, giving solo founders and small teams a complete growth engine — no marketing expertise or dedicated team required.
 
-Just chat with your AI growth director, and it discovers trending topics, generates platform-ready content, pre-checks compliance, publishes safely across platforms, captures intent leads, and compiles business reviews. **Get a full AI growth team at 1/20 the cost of an agency, with zero setup time.**
+Just chat with your AI growth director, and it runs **autonomously 24/7**: discovering trending topics, generating platform-ready content, pre-checking compliance, publishing safely across platforms, capturing intent leads, and compiling business reviews. **It grows your business for you—proactively, not passively waiting for you to act.** Get a full, always-online AI growth team at 1/20 the cost of an agency, with zero setup time.
 
 Unlike bulk-spam publishing tools, GrowthClaw is built on **brand safety + sustainable growth**: high-risk platforms use a draft-box manual-confirmation flow, while other platforms support safe automated publishing. The local-first client keeps your account credentials and business data **private and self-managed**.
 
@@ -54,10 +54,11 @@ Unlike bulk-spam publishing tools, GrowthClaw is built on **brand safety + susta
 
 ## Why GrowthClaw
 
-Building AI agents shouldn't require mastering the command line. GrowthClaw was designed with a simple philosophy: **Agent is not a tool, it's a partner.** Your growth partner should make acquisition, publishing, conversion, and review as easy as chatting.
+Building AI agents shouldn't require mastering the command line. GrowthClaw was designed with a simple philosophy: **Agent is not a tool, it's a partner.** Your growth partner should make acquisition, publishing, conversion, and review as easy as chatting—**and it stays online 24/7, growing your business for you.**
 
 | Challenge | GrowthClaw Solution |
 |-----------|----------------|
+| **Growth is passive** | Not a tool that waits for you—AI agents run autonomously 24/7 and proactively complete the full growth loop from content to review |
 | Marketing takes too much time | AI agents handle content creation, publishing, and lead ops automatically |
 | Agencies are expensive (¥5,000–20,000/month) | At 1/20 the cost, get a full AI growth team |
 | Don't know how to market | AI growth director guides you through everything via chat |
@@ -71,6 +72,9 @@ Building AI agents shouldn't require mastering the command line. GrowthClaw was 
 ---
 
 ## Features
+
+### ⏰ 24/7 Autonomous Operation (Core Difference)
+Configure once, and the agents work around the clock: monitoring trends, publishing on schedule, watching comments & DMs, and compiling business reviews—**no manual supervision needed, the growth loop never stops.** This is the fundamental difference from traditional marketing/growth tools that require manual operation: **they are tools; we are a partner that grows your business for you.**
 
 ### 🎯 Zero Configuration Barrier
 Complete the entire setup—from installation to your first AI interaction—through an intuitive GUI. No terminal commands, no YAML files, no environment variable hunting.
