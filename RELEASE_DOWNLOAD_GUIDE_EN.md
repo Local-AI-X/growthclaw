@@ -1,13 +1,13 @@
-# MarketingClaw Download Guide
+# GrowthClaw Download Guide
 
 ## 📥 Quick Selection
 
 | Operating System | Chip Architecture | Recommended Download |
 |-----------------|-------------------|---------------------|
-| **macOS** | Apple Silicon (M1/M2/M3) | `MarketingClaw-X.X.X-mac-arm64.dmg` |
-| **macOS** | Intel | `MarketingClaw-X.X.X-mac-x64.dmg` |
-| **Windows** | 64-bit (Intel/AMD) | `MarketingClaw-X.X.X-win-x64.exe` |
-| **Windows** | ARM64 | `MarketingClaw-X.X.X-win-arm64.exe` |
+| **macOS** | Apple Silicon (M1/M2/M3) | `GrowthClaw-X.X.X-mac-arm64.dmg` |
+| **macOS** | Intel | `GrowthClaw-X.X.X-mac-x64.dmg` |
+| **Windows** | 64-bit (Intel/AMD) | `GrowthClaw-X.X.X-win-x64.exe` |
+| **Windows** | ARM64 | `GrowthClaw-X.X.X-win-arm64.exe` |
 
 ---
 
@@ -23,16 +23,16 @@
 
 | Filename | Use Case |
 |----------|----------|
-| `MarketingClaw-X.X.X-mac-arm64.dmg` | Apple Silicon Mac (M1/M2/M3 chips) |
-| `MarketingClaw-X.X.X-mac-x64.dmg` | Intel Mac |
-| `MarketingClaw-X.X.X-mac-arm64.zip` | For automatic updates (no need to download manually) |
-| `MarketingClaw-X.X.X-mac-x64.zip` | For automatic updates (no need to download manually) |
+| `GrowthClaw-X.X.X-mac-arm64.dmg` | Apple Silicon Mac (M1/M2/M3 chips) |
+| `GrowthClaw-X.X.X-mac-x64.dmg` | Intel Mac |
+| `GrowthClaw-X.X.X-mac-arm64.zip` | For automatic updates (no need to download manually) |
+| `GrowthClaw-X.X.X-mac-x64.zip` | For automatic updates (no need to download manually) |
 
 ### Installation Steps
 1. Download the appropriate `.dmg` file for your system
 2. Double-click to open the DMG file
-3. Drag the MarketingClaw icon to the Applications folder
-4. Launch MarketingClaw from Launchpad or the Applications folder
+3. Drag the GrowthClaw icon to the Applications folder
+4. Launch GrowthClaw from Launchpad or the Applications folder
 
 > **Note**: If you see a "cannot be opened" warning on first launch, go to **System Settings → Privacy & Security** to allow it.
 
@@ -50,8 +50,8 @@
 
 | Filename | Use Case |
 |----------|----------|
-| `MarketingClaw-X.X.X-win-x64.exe` | 64-bit Windows (Intel/AMD processors) |
-| `MarketingClaw-X.X.X-win-arm64.exe` | ARM64 Windows (e.g., Surface Pro X, etc.) |
+| `GrowthClaw-X.X.X-win-x64.exe` | 64-bit Windows (Intel/AMD processors) |
+| `GrowthClaw-X.X.X-win-arm64.exe` | ARM64 Windows (e.g., Surface Pro X, etc.) |
 
 ### Installation Steps
 1. Download the appropriate `.exe` installer for your system
@@ -75,17 +75,18 @@
 Each release includes SHA256 checksum files to verify download integrity:
 ```bash
 # macOS
-shasum -a 256 -c MarketingClaw-X.X.X-*.sha256
+shasum -a 256 -c GrowthClaw-X.X.X-*.sha256
 
 # Windows (PowerShell)
-Get-FileHash MarketingClaw-X.X.X-*.exe -Algorithm SHA256
+Get-FileHash GrowthClaw-X.X.X-*.exe -Algorithm SHA256
 ```
 
 ---
 
 ## 🆘 Need Help?
 
-- 📖 [Full Documentation](https://github.com/marketingclaw/MarketingClaw#readme)
-- 🐛 [Submit an Issue](https://github.com/marketingclaw/MarketingClaw/issues)
-- 💬 [Join Discussions](https://github.com/marketingclaw/MarketingClaw/discussions)
+- 🌐 [Official Website](https://www.mktclaw.cn/)
+- 📖 [Full Documentation](https://github.com/Local-AI-X/growthclaw#readme)
+- 🐛 [Submit an Issue](https://github.com/Local-AI-X/growthclaw/issues)
+- 💬 [Join Discussions](https://github.com/Local-AI-X/growthclaw/discussions)
 

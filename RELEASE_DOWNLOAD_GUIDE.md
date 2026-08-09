@@ -1,13 +1,13 @@
-# MarketingClaw 下载指南
+# GrowthClaw 玄策 下载指南
 
 ## 📥 快速选择
 
 | 操作系统 | 芯片架构 | 推荐下载 |
 |---------|---------|---------|
-| **macOS** | Apple Silicon (M1/M2/M3) | `MarketingClaw-X.X.X-mac-arm64.dmg` |
-| **macOS** | Intel | `MarketingClaw-X.X.X-mac-x64.dmg` |
-| **Windows** | 64位 (Intel/AMD) | `MarketingClaw-X.X.X-win-x64.exe` |
-| **Windows** | ARM64 | `MarketingClaw-X.X.X-win-arm64.exe` |
+| **macOS** | Apple Silicon (M1/M2/M3) | `GrowthClaw-X.X.X-mac-arm64.dmg` |
+| **macOS** | Intel | `GrowthClaw-X.X.X-mac-x64.dmg` |
+| **Windows** | 64位 (Intel/AMD) | `GrowthClaw-X.X.X-win-x64.exe` |
+| **Windows** | ARM64 | `GrowthClaw-X.X.X-win-arm64.exe` |
 
 ---
 
@@ -23,16 +23,16 @@
 
 | 文件名 | 适用场景 |
 |-------|---------|
-| `MarketingClaw-X.X.X-mac-arm64.dmg` | Apple Silicon Mac (M1/M2/M3 芯片) |
-| `MarketingClaw-X.X.X-mac-x64.dmg` | Intel Mac |
-| `MarketingClaw-X.X.X-mac-arm64.zip` | 自动更新使用（无需手动下载） |
-| `MarketingClaw-X.X.X-mac-x64.zip` | 自动更新使用（无需手动下载） |
+| `GrowthClaw-X.X.X-mac-arm64.dmg` | Apple Silicon Mac (M1/M2/M3 芯片) |
+| `GrowthClaw-X.X.X-mac-x64.dmg` | Intel Mac |
+| `GrowthClaw-X.X.X-mac-arm64.zip` | 自动更新使用（无需手动下载） |
+| `GrowthClaw-X.X.X-mac-x64.zip` | 自动更新使用（无需手动下载） |
 
 ### 安装步骤
 1. 下载对应版本的 `.dmg` 文件
 2. 双击打开 DMG 文件
-3. 将 MarketingClaw 图标拖拽到 Applications 文件夹
-4. 从启动台或应用程序文件夹打开 MarketingClaw
+3. 将 GrowthClaw 图标拖拽到 Applications 文件夹
+4. 从启动台或应用程序文件夹打开 GrowthClaw
 
 > **注意**: 首次打开时如遇"无法打开"提示，请前往 **系统设置 → 隐私与安全性** 中允许打开。
 
@@ -50,8 +50,8 @@
 
 | 文件名 | 适用场景 |
 |-------|---------|
-| `MarketingClaw-X.X.X-win-x64.exe` | 64位 Windows (Intel/AMD 处理器) |
-| `MarketingClaw-X.X.X-win-arm64.exe` | ARM64 Windows (如 Surface Pro X 等) |
+| `GrowthClaw-X.X.X-win-x64.exe` | 64位 Windows (Intel/AMD 处理器) |
+| `GrowthClaw-X.X.X-win-arm64.exe` | ARM64 Windows (如 Surface Pro X 等) |
 
 ### 安装步骤
 1. 下载对应版本的 `.exe` 安装程序
@@ -75,17 +75,18 @@
 每个发布版本都提供 SHA256 校验文件，可验证下载完整性：
 ```bash
 # macOS
-shasum -a 256 -c MarketingClaw-X.X.X-*.sha256
+shasum -a 256 -c GrowthClaw-X.X.X-*.sha256
 
 # Windows (PowerShell)
-Get-FileHash MarketingClaw-X.X.X-*.exe -Algorithm SHA256
+Get-FileHash GrowthClaw-X.X.X-*.exe -Algorithm SHA256
 ```
 
 ---
 
 ## 🆘 需要帮助？
 
-- 📖 [完整文档](https://github.com/marketingclaw/MarketingClaw#readme)
-- 🐛 [提交 Issue](https://github.com/marketingclaw/MarketingClaw/issues)
-- 💬 [加入讨论](https://github.com/marketingclaw/MarketingClaw/discussions)
+- 🌐 [官方网站](https://www.mktclaw.cn/)
+- 📖 [完整文档](https://github.com/Local-AI-X/growthclaw#readme)
+- 🐛 [提交 Issue](https://github.com/Local-AI-X/growthclaw/issues)
+- 💬 [加入讨论](https://github.com/Local-AI-X/growthclaw/discussions)
 
