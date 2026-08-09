@@ -153,7 +153,7 @@ Join our community for discussions, help, and sharing.
 
 | WeChat (CN) |
 | :---: |
-| <img src="resources/wecom-qr.png" width="150" alt="WeChat QR" /> |
+| <img src="resources/wx-qr.png" width="150" alt="WeChat QR" /> |
 
 <p align="center">
   <img src="https://api.star-history.com/svg?repos=Local-AI-X/growthclaw&type=Date" alt="Stars history" />
