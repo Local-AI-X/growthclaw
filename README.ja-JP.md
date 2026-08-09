@@ -162,7 +162,7 @@ Weiboトレンドの自動クロール、Baidu指数の追跡、RSS監視。Grow
 
 | 企業微信 |
 | :---: |
-| <img src="resources/wx-qr.png" width="150" alt="WeChat QRコード" /> |
+| <img src="resources/wx.png" width="150" alt="WeChat QRコード" /> |
 
 ---
 

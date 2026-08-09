@@ -162,7 +162,7 @@
 
 | WeChat Enterprise |
 | :---: |
-| <img src="resources/wx-qr.png" width="150" alt="WeChat QR Code" /> |
+| <img src="resources/wx.png" width="150" alt="WeChat QR Code" /> |
 
 ### Партнёрская программа GrowthClaw 🚀
 

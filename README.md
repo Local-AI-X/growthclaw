@@ -151,7 +151,7 @@
 
 | 企业微信 |
 | :---: |
-| <img src="resources/wx-qr.png" width="150" alt="企业微信二维码" /> |
+| <img src="resources/wx.png" width="150" alt="企业微信二维码" /> |
 
 <p align="center">
   <img src="https://api.star-history.com/svg?repos=Local-AI-X/growthclaw&type=Date" alt="Stars 历史图表" />
